@@ -15,6 +15,11 @@ Each report batch costs 0.02 of the supported stablecoin on the selected network
 The report includes network block numbers, EIP-7702 delegation indicators, contract-code sizes, SHA-256 fingerprints, and explorer links. It does not inspect balances or private keys, prove ownership or malicious intent, or recover assets.
 
 
+## Guided review · 79 USDC
+
+For teams that need an evidence summary, CSV/JSON and one recheck, see the separate [guided Harbor review](https://harbor-agentic-report.sunsetgull22.chatgpt.site/review.html) ([Español](https://harbor-agentic-report.sunsetgull22.chatgpt.site/revision.html)). It covers up to five authorized public EVM addresses and four networks. Request scope first; pay only after receiving a quote. This does not change the automated report or its price.
+
+
 ## Tools
 
 
